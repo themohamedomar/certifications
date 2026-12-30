@@ -16,6 +16,23 @@ Click a certification name to open its certificate image. A blank cell means the
 
 | Certification | Issuer | Issued | Credential ID |
 |---|---|---|---|
+
+Every credential I hold, grouped by issuer, with the issue date and the credential ID where the issuer provides one. Course completions are listed separately at the end, because they are training rather than certification.
+
+Click a certification name to open its certificate image. A blank cell means the issuer did not give that detail on the certificate, not that it is unknown to me.
+
+## INE
+
+| Certification | Issuer | Issued | Credential ID |
+|---|---|---|---|
+| eCDFP - eLearnSecurity Certified Digital Forensics Professional | INE | Sep 2026 | 194637080 |
+| [eCTHP](images/ecthp.jpg) - eLearnSecurity Certified Threat Hunting Professional | INE | Jul 2026 | 189729558 |
+| [eCIR](images/ecir.jpg) - eLearnSecurity Certified Incident Responder | INE | Jun 2026 | 184075457 |
+
+## EC-Council
+
+| Certification | Issuer | Issued | Credential ID |
+|---|---|---|---|
 | [CEH](images/ceh.jpg) - Certified Ethical Hacker | EC-Council | Jul 2026 | ECC0354978162 |
 
 ## SecOps Group
