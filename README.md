@@ -8,7 +8,7 @@ Click a certification name to open its certificate image. A blank cell means the
 
 | Certification | Issuer | Issued | Credential ID |
 |---|---|---|---|
-| eCDFP - eLearnSecurity Certified Digital Forensics Professional | INE | Sep 2026 | 194637080 |
+| [eCDFP](images/ecdfp-cert.jpg) - eLearnSecurity Certified Digital Forensics Professional | INE | Sep 2026 | 194637080 |
 | [eCTHP](images/ecthp.jpg) - eLearnSecurity Certified Threat Hunting Professional | INE | Jul 2026 | 189729558 |
 | [eCIR](images/ecir.jpg) - eLearnSecurity Certified Incident Responder | INE | Jun 2026 | 184075457 |
 
@@ -97,7 +97,7 @@ Each certificate's image lives at `images/<name>.jpg`, named after the credentia
 
 ```text
 images/
-  ecdfp.jpg
+  ecdfp-cert.jpg
   ecthp.jpg
   ecir.jpg
   ceh.jpg
@@ -111,4 +111,4 @@ images/
   cnsp.jpg
 ```
 
-Images are added as they are collected from the issuers' own certificates, so a missing file means the image has not been retrieved yet. Six of the twelve are in place; the rest are pending.
+Images are added as they are collected from the issuers' own certificates, so a missing file means the image has not been retrieved yet. Seven of the twelve are in place; the rest are pending.
