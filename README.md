@@ -2,40 +2,40 @@
 
 Every credential I hold, grouped by issuer, with the issue date and the credential ID where the issuer provides one. Course completions are listed separately at the end, because they are training rather than certification.
 
-A blank cell means the issuer did not give that detail on the certificate, not that it is unknown to me.
+Click a certification name to open its certificate image. A blank cell means the issuer did not give that detail on the certificate, not that it is unknown to me.
 
 ## INE
 
 | Certification | Issuer | Issued | Credential ID |
 |---|---|---|---|
-| eCDFP | INE | Sep 2026 | 194637080 |
-| eCTHP | INE | Jul 2026 | 189729558 |
-| eCIR | INE | Jun 2026 | 184075457 |
+| [eCDFP](images/ecdfp.jpg) - eLearnSecurity Certified Digital Forensics Professional | INE | Sep 2026 | 194637080 |
+| [eCTHP](images/ecthp.jpg) - eLearnSecurity Certified Threat Hunting Professional | INE | Jul 2026 | 189729558 |
+| [eCIR](images/ecir.jpg) - eLearnSecurity Certified Incident Responder | INE | Jun 2026 | 184075457 |
 
 ## EC-Council
 
 | Certification | Issuer | Issued | Credential ID |
 |---|---|---|---|
-| CEH | EC-Council | Jul 2026 | ECC0354978162 |
+| [CEH](images/ceh.jpg) - Certified Ethical Hacker | EC-Council | Jul 2026 | ECC0354978162 |
 
 ## SecOps Group
 
 | Certification | Issuer | Issued | Credential ID |
 |---|---|---|---|
-| CBTP | SecOps Group | Mar 2026 | 11177993 |
-| CSEDP | SecOps Group | Feb 2026 | 10970589 |
+| [CBTP](images/cbtp.jpg) - Certified Blue Team Practitioner (with merit) | SecOps Group | Mar 2026 | 11177993 |
+| [CSEDP](images/csedp.jpg) - Certified Social Engineering Defense Practitioner (with merit) | SecOps Group | Feb 2026 | 10970589 |
 
 ## Security Blue Team
 
 | Certification | Issuer | Issued | Credential ID |
 |---|---|---|---|
-| BTJA | Security Blue Team | Feb 2026 | 290597173 |
+| BTJA - Blue Team Junior Analyst | Security Blue Team | Feb 2026 | 290597173 |
 
 ## Red Team Leaders
 
 | Certification | Issuer | Issued | Credential ID |
 |---|---|---|---|
-| CTIGA | Red Team Leaders | Feb 2026 |  |
+| [CTIGA](images/ctiga.jpg) - Certified Threat Intelligence and Governance Analyst ([verify](https://courses.redteamleaders.com/exam-completion/e89eee428e72f164)) | Red Team Leaders | Feb 2026 |  |
 
 ## CompTIA and Packt
 
@@ -93,22 +93,22 @@ A blank cell means the issuer did not give that detail on the certificate, not t
 
 ## Certificate images
 
-Each certificate's image lives at `images/<name>.png`, named after the credential in lowercase with hyphens, for example `images/ecdfp.png`, `images/ceh.png`, `images/cysa-plus.png`.
+Each certificate's image lives at `images/<name>.jpg`, named after the credential in lowercase, for example `images/ecir.jpg` for eCIR. The tables above link to them.
 
 ```text
 images/
-  ecdfp.png
-  ecthp.png
-  ecir.png
-  ceh.png
-  cbtp.png
-  csedp.png
-  btja.png
-  ctiga.png
-  cysa-plus.png
-  comptia-a-plus.png
-  hcia-security.png
-  cnsp.png
+  ecdfp.jpg
+  ecthp.jpg
+  ecir.jpg
+  ceh.jpg
+  cbtp.jpg
+  csedp.jpg
+  btja.jpg
+  ctiga.jpg
+  cysa-plus.jpg
+  comptia-a-plus.jpg
+  hcia-security.jpg
+  cnsp.jpg
 ```
 
-Images are added as they are collected from the issuers' own verification pages, so a missing file means the image has not been retrieved yet.
+Images are added as they are collected from the issuers' own certificates, so a missing file means the image has not been retrieved yet. Six of the twelve are in place; the rest are pending.
